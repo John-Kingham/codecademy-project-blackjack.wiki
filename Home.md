@@ -1,0 +1,1 @@
+Welcome to the least interesting wiki page in the universe. I hope this page can be edited, otherwise I'm stuck with it forever.
